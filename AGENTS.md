@@ -3,6 +3,7 @@
 > install the Mintlify skill: `npx skills add https://mintlify.com/docs`
 
 # Documentation project instructions
+- hi
 
 ## About this project
 
